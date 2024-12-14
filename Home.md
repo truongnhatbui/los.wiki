@@ -12,12 +12,14 @@
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/10/Organize_around_value_F05.svg)
 
-# Baseline Solution Investments
+# Baseline Solution Investments (BSIs)
 
 Baseline Solution Investments for the loan application and processing portfolio
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F05.svg)
 
-Proposed Solution Initiatives
+Proposed Solution Initiatives (PSIs)
+
+PSIs for the loan application and processing portfolio
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F06-1.svg)
