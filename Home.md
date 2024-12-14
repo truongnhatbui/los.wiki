@@ -17,3 +17,7 @@
 Baseline Solution Investments for the loan application and processing portfolio
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F05.svg)
+
+Proposed Solution Initiatives
+
+![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F06-1.svg)
