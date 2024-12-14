@@ -36,3 +36,10 @@ Total forecast for BSIs and PSIs for the loan application and processing portfol
 
 One group’s budget recommendation
 ![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F11.svg)
+
+Internal vs. External Customers
+
+Product Management supports internal and external customers
+![Product Management supports internal and external customers](https://scaledagileframework.com/wp-content/uploads/2022/11/Product_Management_F03-1.svg)
+
+![](https://scaledagileframework.com/wp-content/uploads/2022/11/Product_Management_F04.svg)
