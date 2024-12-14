@@ -33,3 +33,6 @@ Epic cost inputs for the loan application and processing portfolio
 Total forecast for BSIs and PSIs for the loan application and processing portfolio
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F10.svg)
+
+One group’s budget recommendation
+![](https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F11.svg)
