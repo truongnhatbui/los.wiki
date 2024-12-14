@@ -1,3 +1,7 @@
+# Loan Application and Processing Portfolio
+
+https://scaledagileframework.com/wp-content/uploads/2022/12/Participatory_Budgeting_F02.svg
+
 # Fulfillment Value Streams
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Organize_around_value_F06.svg)
