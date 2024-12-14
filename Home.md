@@ -6,6 +6,9 @@
 
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Organize_around_value_F06.svg)
 
+Fulfillment DVS pattern for a consumer loan
+![](https://scaledagileframework.com/wp-content/uploads/2022/11/Development_Value_Streams_F03.svg)
+
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Organize_around_value_F04.svg)
 
 # Value Stream Definition Template
