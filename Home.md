@@ -9,6 +9,9 @@
 Fulfillment DVS pattern for a consumer loan
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Development_Value_Streams_F03.svg)
 
+Customer journey map for the consumer loan value stream
+![](https://scaledagileframework.com/wp-content/uploads/2022/11/Operational_Value_Streams_F06-1.svg)
+
 ![](https://scaledagileframework.com/wp-content/uploads/2022/11/Organize_around_value_F04.svg)
 
 # Value Stream Definition Template
